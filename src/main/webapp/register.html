@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>FoodHub - Sign Up</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.signup-container{
+    width:400px;
+    background:#ffffff;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.15);
+}
+
+.logo{
+    text-align:center;
+    font-size:32px;
+    font-weight:bold;
+    color:#fc8019;
+    margin-bottom:10px;
+}
+
+.signup-container h2{
+    text-align:center;
+    color:#333;
+    margin-bottom:5px;
+}
+
+.signup-container p{
+    text-align:center;
+    color:#777;
+    margin-bottom:25px;
+    font-size:14px;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:bold;
+    color:#444;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #dcdcdc;
+    border-radius:6px;
+    outline:none;
+    font-size:15px;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus{
+    border-color:#fc8019;
+}
+
+.input-group textarea{
+    resize:none;
+    height:80px;
+}
+
+.signup-btn{
+    width:100%;
+    padding:13px;
+    background:#fc8019;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.signup-btn:hover{
+    background:#e76f00;
+}
+
+.login-text{
+    margin-top:20px;
+    text-align:center;
+    color:#666;
+}
+
+.login-text a{
+    color:#fc8019;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.login-text a:hover{
+    text-decoration:underline;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="signup-container">
+
+<div class="logo">FoodHub</div>
+
+<h2>Create Account</h2>
+
+<p>Sign up to order your favourite food.</p>
+
+<form action="register" method="post">
+
+<div class="input-group">
+<label>Full Name</label>
+<input type="text" name="name" placeholder="Enter your name" required>
+</div>
+
+
+
+<div class="input-group">
+<label>Password</label>
+<input type="password" name="password" placeholder="Enter your password" required>
+</div>
+
+<div class="input-group">
+<label>Email ID</label>
+<input type="email" name="email"  placeholder="Enter your email address" required>
+</div>
+
+<div class="input-group">
+<label>Role</label>
+<select name="role" required>
+<option value="">Select Role</option>
+<option>Customer</option>
+<option>Restaurant</option>
+<option>Admin</option>
+<option>Super Admin</option>
+</select>
+</div>
+
+<div class="input-group">
+<label>Address</label>
+<textarea name="address" placeholder="Enter your address"></textarea>
+</div>
+
+<button type="submit" class="signup-btn">Create Account</button>
+
+<div class="login-text">
+Already have an account?
+<a href="login.html">Login</a>
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
